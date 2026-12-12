@@ -1,5 +1,5 @@
-// import heroImage from "../assets/hero.png";
 import { useEffect, useRef, useState } from "react";
+import { imageSources, videoSources } from "../media.js";
 
 export function Header({ onApply }) {
   const heroVideoRef = useRef(null);
@@ -76,7 +76,7 @@ export function Header({ onApply }) {
         <div className="hero-showreel">
           <video
             ref={heroVideoRef}
-            src={`/videos/${encodeURIComponent("SWATHI GYNEC MAM 200K VIDEO_3.mp4")}`}
+            src={videoSources.hero}
             loop
             playsInline
             preload="auto"
@@ -100,7 +100,7 @@ export function Header({ onApply }) {
 
       <div className="top">
         <a className="logo" href="#top">
-          <img src="/logo.png" alt="Socialdaa" />
+          <img src={imageSources.logo} alt="Socialdaa" />
         </a>
       </div>
 

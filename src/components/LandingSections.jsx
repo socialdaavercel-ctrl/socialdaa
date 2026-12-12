@@ -1,30 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import teamImage from "../assets/team.jpg";
-import glowRoshImage from "../assets/glow_rosh.jpg";
-import coachRakaniyaImage from "../assets/coach_rakaniya.jpg";
-import drMokanalakshmiImage from "../assets/dr.mokanalakshmi_derm.jpg";
-import drHananImage from "../assets/dr_hanan_derm.jpg";
-import arunAnnaduraiImage from "../assets/arunannadurai.jpg";
-import madhuKumareshImage from "../assets/madhu_kumaresh.jpg";
-import drSwatiImage from "../assets/dr.swati.jpg";
-import chenImage from "../assets/chen.jpg";
-import ramyajaImage from "../assets/ramyaja.jpg";
-import mahalakshmiImage from "../assets/mahalakshmi.jpg";
-import varifiedvaImage from "../assets/varifiedva.jpg";
-import manimaranImage from "../assets/manimaran.jpg";
-import narenImage from "../assets/naren.jpg";
-import karupattiImage from "../assets/karupatti.jpg";
-import diademImage from "../assets/diademstore.jpg";
-import nutritionistImage from "../assets/nutritionist.jpg";
-import choiceofsudhaImage from "../assets/choiceofsudha.jpg";
-import lokeshImage from "../assets/lokesh.jpg";
-import nishaaImage from "../assets/nishaa.jpg";
-import shreevarmaImage from "../assets/shreevarma.jpg";
-import growwithmaniImage from "../assets/growwithmani.jpg";
-import pothysImage from "../assets/pothys.jpg";
-import iamdoctorfarmerImage from "../assets/iamdoctorfarmer.jpg";
-import abinayaImage from "../assets/abinaya.jpg";
-import techwithkavithaImage from "../assets/techwithkavitha.jpg";
+import { imageSources, videoSources } from "../media.js";
 
 export function StatementSection() {
   return (
@@ -51,7 +26,7 @@ export function UrgencySection() {
       growth: "100K",
       timeline: "1 month",
       initials: "GR",
-      image: glowRoshImage,
+      image: imageSources.glowRosh,
     },
     {
       name: "coach_rakaniya",
@@ -63,7 +38,7 @@ export function UrgencySection() {
       growth: "100K",
       timeline: "3 months",
       initials: "CR",
-      image: coachRakaniyaImage,
+      image: imageSources.coachRakaniya,
     },
     {
       name: "dr.mokanalakshmi_derm",
@@ -75,7 +50,7 @@ export function UrgencySection() {
       growth: "100K",
       timeline: "13 reels",
       initials: "DM",
-      image: drMokanalakshmiImage,
+      image: imageSources.drMokanalakshmi,
     },
     {
       name: "dr.hanan_derm",
@@ -87,7 +62,7 @@ export function UrgencySection() {
       growth: "100K",
       timeline: "2 months",
       initials: "DH",
-      image: drHananImage,
+      image: imageSources.drHanan,
     },
     {
       name: "arunannadurai_official",
@@ -99,7 +74,7 @@ export function UrgencySection() {
       growth: "58K",
       timeline: "6 months",
       initials: "AA",
-      image: arunAnnaduraiImage,
+      image: imageSources.arunAnnadurai,
     },
     {
       name: "madhu_kumaresh",
@@ -111,7 +86,7 @@ export function UrgencySection() {
       growth: "100K",
       timeline: "3 months",
       initials: "MK",
-      image: madhuKumareshImage,
+      image: imageSources.madhuKumaresh,
     },
     {
       name: "dr.chen_yourgutbuddy",
@@ -123,7 +98,7 @@ export function UrgencySection() {
       growth: "135K",
       timeline: "3 months",
       initials: "DC",
-      image: chenImage,
+      image: imageSources.chen,
     },
     {
       name: "drramyaja_smiles",
@@ -136,7 +111,7 @@ export function UrgencySection() {
       timeline: "1.5 months",
       timelineIsIllustrative: true,
       initials: "DR",
-      image: ramyajaImage,
+      image: imageSources.ramyaja,
     },
     {
       name: "drsmahalakshmi",
@@ -149,7 +124,7 @@ export function UrgencySection() {
       timeline: "100K in 17 reels",
       timelineIsIllustrative: true,
       initials: "DM",
-      image: mahalakshmiImage,
+      image: imageSources.mahalakshmi,
     },
     {
       name: "varifiedva",
@@ -162,7 +137,7 @@ export function UrgencySection() {
       timeline: "1 month",
       timelineIsIllustrative: true,
       initials: "VV",
-      image: varifiedvaImage,
+      image: imageSources.varifiedva,
     },
     {
       name: "dr.manodarshini_manimaran",
@@ -175,7 +150,7 @@ export function UrgencySection() {
       timeline: "2 months",
       timelineIsIllustrative: true,
       initials: "DM",
-      image: manimaranImage,
+      image: imageSources.manimaran,
     },
     {
       name: "naren_sage",
@@ -187,7 +162,7 @@ export function UrgencySection() {
       growth: "152K",
       timeline: "6 months",
       initials: "NS",
-      image: narenImage,
+      image: imageSources.naren,
     },
     {
       name: "karupatti_murali",
@@ -200,7 +175,7 @@ export function UrgencySection() {
       timeline: "1 Month",
       timelineIsIllustrative: true,
       initials: "KM",
-      image: karupattiImage,
+      image: imageSources.karupatti,
     },
     {
       name: "diademstore.in",
@@ -213,7 +188,7 @@ export function UrgencySection() {
       timeline: "100K in 30 reels",
       timelineIsIllustrative: true,
       initials: "DS",
-      image: diademImage,
+      image: imageSources.diadem,
     },
     {
       name: "nutritionist_sandhyamanian",
@@ -226,7 +201,7 @@ export function UrgencySection() {
       timeline: "3 months",
       timelineIsIllustrative: true,
       initials: "NS",
-      image: nutritionistImage,
+      image: imageSources.nutritionist,
     },
     {
       name: "suchitra_raghavan",
@@ -251,7 +226,7 @@ export function UrgencySection() {
       timeline: "1 month",
       timelineIsIllustrative: true,
       initials: "CS",
-      image: choiceofsudhaImage,
+      image: imageSources.choiceOfSudha,
     },
     {
       name: "drlokesh_plasticsurgeon",
@@ -263,7 +238,7 @@ export function UrgencySection() {
       growth: "159K",
       timeline: "150 videos",
       initials: "DL",
-      image: lokeshImage,
+      image: imageSources.lokesh,
     },
     {
       name: "dr_nishaa",
@@ -276,7 +251,7 @@ export function UrgencySection() {
       timeline: "100K in 25 reels",
       timelineIsIllustrative: true,
       initials: "DN",
-      image: nishaaImage,
+      image: imageSources.nishaa,
     },
     {
       name: "shreevarma_tamil",
@@ -289,7 +264,7 @@ export function UrgencySection() {
       timeline: "6 months",
       timelineIsIllustrative: true,
       initials: "ST",
-      image: shreevarmaImage,
+      image: imageSources.shreevarma,
     },
     {
       name: "_growwithmani",
@@ -302,7 +277,7 @@ export function UrgencySection() {
       timeline: "2 months",
       timelineIsIllustrative: true,
       initials: "GM",
-      image: growwithmaniImage,
+      image: imageSources.growWithMani,
     },
     {
       name: "dr.swati_nethaji",
@@ -314,7 +289,7 @@ export function UrgencySection() {
       growth: "206K",
       timeline: "5 months",
       initials: "DN",
-      image: drSwatiImage,
+      image: imageSources.drSwati,
     },
     {
       name: "pothys.ramesh",
@@ -327,7 +302,7 @@ export function UrgencySection() {
       timeline: "1 month",
       timelineIsIllustrative: true,
       initials: "PR",
-      image: pothysImage,
+      image: imageSources.pothys,
     },
     {
       name: "iamdoctorfarmer",
@@ -340,7 +315,7 @@ export function UrgencySection() {
       timeline: "6 months",
       timelineIsIllustrative: true,
       initials: "DF",
-      image: iamdoctorfarmerImage,
+      image: imageSources.iamDoctorFarmer,
     },
     {
       name: "Dr. Abinaya Vijayan",
@@ -352,7 +327,7 @@ export function UrgencySection() {
       growth: "171K",
       timeline: "29 reels",
       initials: "AV",
-      image: abinayaImage,
+      image: imageSources.abinaya,
     },
     {
       name: "Tech with Kavitha",
@@ -365,7 +340,7 @@ export function UrgencySection() {
       timeline: "100K in 17 videos",
       timelineIsIllustrative: true,
       initials: "TK",
-      image: techwithkavithaImage,
+      image: imageSources.techWithKavitha,
     },
   ];
   const [growthIndex, setGrowthIndex] = useState(19);
@@ -426,7 +401,7 @@ export function UrgencySection() {
                     <span className="visibility-bar-fill visibility-bar-fill--high" />
                     <img
                       className="visibility-bar-avatar"
-                      src="/pothys.png"
+                      src={imageSources.pothysFeatured}
                       alt=""
                     />
                   </div>
@@ -439,7 +414,7 @@ export function UrgencySection() {
                     <span className="visibility-bar-fill visibility-bar-fill--low" />
                     <img
                       className="visibility-bar-avatar"
-                      src="/ram.png"
+                      src={imageSources.ram}
                       alt=""
                     />
                   </div>
@@ -631,7 +606,7 @@ export function ProcessSection() {
             <div className="how-portraits">
               <div className="portrait portrait-team">
                 <img
-                  src={teamImage}
+                  src={imageSources.team}
                   alt="The Socialdaa team outside the Socialdaa office"
                 />
               </div>
@@ -764,32 +739,32 @@ export function WorkSection({ onApply }) {
     {
       name: "Dr. Abinaya Vijayan",
       role: "100K followers in 29 reels",
-      file: "iphone-compatible/abinaya.mp4",
+      src: videoSources.abinaya,
     },
     {
       name: "Dr. Hanan",
       role: "100K followers in 2 months",
-      file: "iphone-compatible/hanan.mp4",
+      src: videoSources.hanan,
     },
     {
       name: "Swathi",
       role: "100K followers · Architect & Luxury Interior Designer",
-      file: "Swatrhi mam 100k remastered.mp4",
+      src: videoSources.swathi,
     },
     {
       name: "Arun Annadurai",
       role: "42K to 100K+ · Creator & Entrepreneur",
-      file: "iphone-compatible/arun.mp4",
+      src: videoSources.arun,
     },
     {
       name: "Dr. Sakthivel Sivasubramanian",
       role: "100K in 13 reels · Chief Endocrinologist",
-      file: "100k in 13 Reels 😭❤️Sakthiiii sir you beauty! The Universe gave you what you exactly wanted.You.mp4",
+      src: videoSources.sakthi,
     },
     {
       name: "Dr. Surya",
       role: "Dermatologist · 52K to 114K",
-      file: "iphone-compatible/surya.mp4",
+      src: videoSources.surya,
     },
   ];
 
@@ -803,8 +778,6 @@ export function WorkSection({ onApply }) {
   const [canScrollPrevious, setCanScrollPrevious] = useState(false);
   const [canScrollNext, setCanScrollNext] = useState(true);
   const reelsRef = useRef(null);
-  const getVideoSource = (file) =>
-    `/videos/${file.split("/").map(encodeURIComponent).join("/")}`;
 
   useEffect(() => {
     const reels = reelsRef.current;
@@ -817,6 +790,7 @@ export function WorkSection({ onApply }) {
           const index = Number(video.dataset.index);
 
           if (entry.isIntersecting) {
+            video.muted = true;
             video.play().catch((error) => {
               if (error.name !== "AbortError") {
                 video.muted = true;
@@ -837,6 +811,7 @@ export function WorkSection({ onApply }) {
     );
 
     reels.querySelectorAll(".reel video").forEach((video) => {
+      video.muted = true;
       observer.observe(video);
     });
 
@@ -929,11 +904,11 @@ export function WorkSection({ onApply }) {
         <div className="reels-frame">
           <div className="reels" ref={reelsRef}>
             {videos.map((video, index) => (
-              <div className="reel" key={video.file}>
+              <div className="reel" key={video.src}>
                 <video
                   data-index={index}
-                  src={getVideoSource(video.file)}
-                  muted
+                  src={video.src}
+                  muted={mutedVideos.has(index)}
                   loop
                   playsInline
                   preload="metadata"
@@ -1286,7 +1261,7 @@ export function Footer() {
         <div className="footer-row">
           <a href="mailto:hello@socialdaa.com">hello@socialdaa.com</a>
           <a className="logo" href="#top">
-            <img src="/logo.png" alt="Socialdaa" />
+            <img src={imageSources.logo} alt="Socialdaa" />
           </a>
           <a
             href="https://www.instagram.com/socialdaa/"

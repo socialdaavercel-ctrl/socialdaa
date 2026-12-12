@@ -19,3 +19,7 @@ If you are developing a production application, we recommend using TypeScript wi
 ## Shared lead storage
 
 Follow [GOOGLE_SHEETS_SETUP.md](./GOOGLE_SHEETS_SETUP.md) to connect website applications and the lead dashboard to the shared Google Sheet.
+
+## Portfolio media
+
+Portfolio videos and portfolio photos are served from Cloudinary using the direct URLs in `src/media.js`, keeping those files out of the Vercel deployment. Replace those URLs when updating media. The small public PNGs (`logo.png`, `pothys.png`, and `ram.png`) remain bundled locally.
