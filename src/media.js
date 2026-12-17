@@ -4,7 +4,7 @@ const cloudinaryImageUrl = (asset) =>
   `https://res.cloudinary.com/a7k0scnt/image/upload/${asset}`;
 
 export const videoSources = {
-  hero: cloudinaryVideoUrl("v1797057987/SWATHI_GYNEC_MAM_200K_VIDEO_3.mp4"),
+  hero: "https://res.cloudinary.com/ibqdhnfx/video/upload/v1797498845/VSL-01_2.mp4",
   abinaya: cloudinaryVideoUrl("v1797058197/abinaya.mp4"),
   hanan: cloudinaryVideoUrl("v1797058197/hanan.mp4"),
   swathi: cloudinaryVideoUrl("v1797057988/Swatrhi_mam_100k_remastered.mp4"),
