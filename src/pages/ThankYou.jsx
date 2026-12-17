@@ -5,16 +5,41 @@ import "./ThankYou.css";
 export default function ThankYou() {
   const location = useLocation();
   const application = location.state?.application;
+  const leadId = location.state?.leadId;
   const submissionTracked = useRef(false);
 
   useEffect(() => {
-    if (submissionTracked.current || typeof window.fbq !== "function") {
+    if (submissionTracked.current || !application) {
       return;
     }
 
-    window.fbq("track", "SubmitApplication");
-    submissionTracked.current = true;
-  }, []);
+    const deduplicationKey = leadId
+      ? `socialdaa-meta-lead:${leadId}`
+      : "socialdaa-meta-lead:unknown";
+
+    let attempts = 0;
+    const trackSubmission = () => {
+      if (typeof window.fbq !== "function") {
+        attempts += 1;
+        if (attempts < 20) {
+          window.setTimeout(trackSubmission, 100);
+        }
+        return;
+      }
+
+      if (window.sessionStorage.getItem(deduplicationKey) !== "tracked") {
+        window.fbq("track", "Lead", {
+          content_name: application.brand || "Personal brand",
+        });
+        window.fbq("track", "SubmitApplication");
+        window.sessionStorage.setItem(deduplicationKey, "tracked");
+      }
+
+      submissionTracked.current = true;
+    };
+
+    trackSubmission();
+  }, [application, leadId]);
 
   return (
     <div className="thank-you-page">

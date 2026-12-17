@@ -164,8 +164,9 @@ export default function ApplicationOverlay({ open, onClose }) {
     };
 
     setIsSubmitting(true);
+    let savedLead;
     try {
-      await saveLead(finalApplicationData);
+      savedLead = await saveLead(finalApplicationData);
     } catch (submissionError) {
       setError(
         submissionError.message ||
@@ -187,15 +188,11 @@ export default function ApplicationOverlay({ open, onClose }) {
       });
     }
 
-    // Meta Pixel tracking
-    if (typeof window.fbq === "function") {
-      window.fbq("track", "Lead");
-    }
-
     // Redirect to separate Thank You page
     navigate("/thank-you", {
       state: {
         application: finalApplicationData,
+        leadId: savedLead?.id,
       },
     });
 
